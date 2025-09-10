@@ -1,0 +1,6 @@
+@EnemApi_HostAddress = http://localhost:5106
+
+GET {{EnemApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
